@@ -1,0 +1,27 @@
+{
+  "personal": {
+    "name": "Your Name",
+    "title": "Your Professional Title",
+    "location": "City, Country",
+    "email": "your@email.com",
+    "phone": "+1234567890",
+    "avatar": "assets/images/profile.jpg",
+    "background": "assets/images/background.jpg",
+    "github": "yourusername",
+    "linkedin": "https://linkedin.com/in/yourprofile",
+    "website": "https://yoursite.com"
+  },
+  "theme": {
+    "primary": "#48c6ef",
+    "secondary": "#b36ff4",
+    "accent": "#f7971e",
+    "default": "dark"
+  },
+  "languages": {"available": ["en"], "default": "en"},
+  "sections": {"enabled": ["about","experience","skills","projects","certifications","contact"], "order": ["about","experience","skills","projects","certifications","contact"]},
+  "analytics": {"provider": null, "domain": ""},
+  "contact": {"provider": "mailto", "honeypot": true},
+  "pwa": {"name": "Resume", "short_name": "Resume", "theme_color": "#48c6ef", "background_color": "#0b0f1a"},
+  "features": {"theme_toggle": true, "qr_code": false},
+  "meta": {"title": "Your Name — Resume", "description": "Professional resume and portfolio", "keywords": "resume, portfolio, professional", "author": ""}
+}

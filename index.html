@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title data-i18n="meta.title">Your Name — Resume</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Vazirmatn:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/base.css">
+  <link rel="stylesheet" href="styles/components.css">
+  <link rel="stylesheet" href="styles/theme-dark.css" id="theme-style">
+  <link rel="stylesheet" href="styles/print.css" media="print">
+  <link rel="manifest" href="pwa/manifest.json">
+  <link rel="icon" type="image/svg+xml" id="dynamic-favicon">
+  <meta name="description" content="Professional resume and portfolio" id="meta-description">
+  <meta name="keywords" content="resume, portfolio, professional" id="meta-keywords">
+  <meta name="author" content="" id="meta-author">
+  <meta property="og:title" content="" id="og-title">
+  <meta property="og:description" content="" id="og-description">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="" id="og-url">
+  <meta property="og:image" content="" id="og-image">
+  <meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+  <div class="bg" id="bg-element"></div>
+  <div class="loading-overlay" id="loading-overlay"><div class="loading-spinner"></div><p data-i18n="ui.loading">Loading...</p></div>
+  <header>
+    <img src="" class="avatar floating" alt="Profile" id="profile-avatar" />
+    <button id="lang-toggle" class="lang">FA</button>
+    <button id="theme-toggle" class="theme-btn" style="display: none;"><span class="theme-icon">🌙</span></button>
+    <div class="hero"><div><h1 id="person-name">Your Name</h1><div id="person-title" class="subtitle">Your Professional Title</div><div class="contacts" id="contact-info"></div></div></div>
+  </header>
+  <main>
+    <div class="tabs" id="navigation-tabs"></div>
+    <div id="content-sections">
+      <section id="about" class="content-section active"><h2 data-i18n="ui.about_label">About Me</h2><p id="about-text"></p></section>
+      <section id="experience" class="content-section"><h2 data-i18n="ui.experience_label">Experience</h2><div id="experience-list" class="timeline"></div></section>
+      <section id="skills" class="content-section"><h2 data-i18n="ui.skills_label">Skills</h2><div id="skills-list" class="skills-grid"></div></section>
+      <section id="projects" class="content-section"><h2 data-i18n="ui.projects_label">Projects</h2><div id="projects-list" class="projects-grid"></div></section>
+      <section id="certifications" class="content-section"><h2 data-i18n="ui.certifications_label">Certifications</h2><div id="certifications-list" class="certifications-grid"></div></section>
+      <section id="contact" class="content-section"><h2 data-i18n="ui.contact_label">Contact Me</h2><form id="contact-form" class="contact-form"><input name="name" data-i18n-placeholder="ui.name_placeholder" placeholder="Name" required><input name="email" type="email" data-i18n-placeholder="ui.email_placeholder" placeholder="Email" required><input name="phone" type="tel" data-i18n-placeholder="ui.phone_placeholder" placeholder="Phone"><input name="subject" data-i18n-placeholder="ui.subject_placeholder" placeholder="Subject"><textarea name="message" rows="4" data-i18n-placeholder="ui.message_placeholder" placeholder="Your message" required></textarea><input type="text" name="company" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px;opacity:0" aria-hidden="true"><button type="submit"><span data-i18n="ui.send_message">Send Message</span></button></form></section>
+    </div>
+    <div class="floating-actions"><button id="pdf-download" class="fab" title="Download PDF"><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M14,2H6A2,2 0 0,0 4,4V20A2,2 0 0,0 6,22H18A2,2 0 0,0 20,20V8L14,2M18,20H6V4H13V9H18V20Z" /></svg></button><button id="qr-toggle" class="fab" title="Show QR Code" style="display: none;"><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M3,11H5V13H3V11M11,5H13V9H11V5M9,11H13V15H9V11M15,11H17V13H15V11M19,5H21V9H19V5M5,3H9V7H5V3M3,5H5V7H3V5M5,11H7V13H5V11M11,3H13V7H11V3M13,13H15V15H13V13M15,15H17V17H15V15M15,17H17V19H15V17M15,5H17V9H15V5M17,11H19V15H17V11M19,15H21V19H19V15M21,17H23V21H21V17M3,19H5V21H3V19Z" /></svg></button></div>
+  </main>
+  <div id="qr-modal" class="modal" style="display: none;"><div class="modal-content"><span class="close">&times;</span><h3>Business Card QR</h3><div id="qr-code"></div><p>Scan to save contact info</p></div></div>
+  <div id="toast-container" class="toast-container"></div>
+  <script src="scripts/config-loader.js"></script>
+  <script src="scripts/i18n.js"></script>
+  <script src="scripts/theme.js"></script>
+  <script src="scripts/analytics.js"></script>
+  <script src="scripts/seo.js"></script>
+  <script src="scripts/ui.js"></script>
+  <script src="scripts/contact.js"></script>
+  <script src="scripts/qr-generator.js"></script>
+  <script src="scripts/print.js"></script>
+  <script src="scripts/pwa.js"></script>
+  <script src="scripts/bg.js"></script>
+  <script src="scripts/boot.js"></script>
+</body>
+</html>
